@@ -1,0 +1,46 @@
+# Authentication & sensitive data
+auth.json
+
+# Output directories
+out_html/
+*.db
+*.sqlite
+*.sqlite3
+
+# Automation state and reports
+crawl_report_*.json
+scheduler_state.json
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
